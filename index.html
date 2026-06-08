@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Digital Portfolio</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        header, footer{
+            background-color: lightblue;
+            padding: 15px;
+            text-align: center;
+        }
+
+        main{
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        section{
+            flex: 3;
+        }
+
+        aside{
+            flex: 1;
+            background-color: #f2f2f2;
+            padding: 10px;
+        }
+
+        .profile{
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        table{
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+
+        form{
+            margin-top: 20px;
+        }
+
+        input, textarea{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Digital Portfolio</h1>
+    </header>
+
+    <main>
+
+        <section>
+
+            <article>
+                <h2>About Me</h2>
+                <p>
+                    Hello! My name is MadhuBala.
+                    I am currently pursuing B.Tech and interested in Web Development.
+                </p>
+            </article>
+
+            <!-- Grouping using DIV -->
+            <div class="profile">
+                <h2>Profile Information</h2>
+                <p>Name: MadhuBala</p>
+                <p>Course: B.Tech</p>
+                <button>View Profile</button>
+            </div>
+
+            <!-- Table -->
+            <h2>Student Details</h2>
+
+            <table>
+                <caption><b>Student Information Table</b></caption>
+
+                <tr>
+                    <th colspan="3">Student Details</th>
+                </tr>
+
+                <tr>
+                    <th>Name</th>
+                    <th>Course</th>
+                    <th>Year</th>
+                </tr>
+
+                <tr>
+                    <td rowspan="2">MadhuBala</td>
+                    <td>B.Tech</td>
+                    <td>1st Year</td>
+                </tr>
+
+                <tr>
+                    <td>CSE</td>
+                    <td>2026</td>
+                </tr>
+
+                <tr>
+                    <td>Riya</td>
+                    <td>BCA</td>
+                    <td>2nd Year</td>
+                </tr>
+            </table>
+
+            <!-- Contact Form -->
+            <h2>Contact Me</h2>
+
+            <form>
+                <label>Full Name:</label>
+                <input type="text" required>
+
+                <label>Email:</label>
+                <input type="email" required>
+
+                <label>Phone Number:</label>
+                <input type="tel" required>
+
+                <label>Message:</label>
+                <textarea rows="4"></textarea>
+
+                <input type="submit" value="Send">
+            </form>
+
+            <!-- Iframe Video -->
+            <h2>My Favorite Video</h2>
+
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                title="YouTube Video"
+                allowfullscreen>
+            </iframe>
+
+        </section>
+
+        <aside>
+            <h3>Quick Links</h3>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MadhuBala. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
